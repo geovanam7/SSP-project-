@@ -1,0 +1,51 @@
+{
+  "info": {
+    "_postman_id": "13eafd61-ceee-437d-89ce-14e2089bbe8f",
+    "name": "SSP",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "39754008"
+  },
+  "item": [
+    {
+      "name": "create product",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "exec": [
+              ""
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        }
+      ],
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"name\": \"PlayStation 775\",\r\n  \"url\": \"https://loja.com/ps5\",\r\n  \"targetPrice\": 2222,\r\n  \"notificationEmail\": \"geo@email.com\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8080/product",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "product"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}
